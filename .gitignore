@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build outputs & TypeScript caches
+dist/
+server/dist/
+client/dist/
+*.tsbuildinfo
+
+# Local SQLite database files
+data/*.db*
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Logs & test coverage
+*.log
+coverage/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.ai-docs/

@@ -1,0 +1,21 @@
+services:
+  githot:
+    build: .
+    container_name: githot-radar
+    restart: unless-stopped
+    ports:
+      - "${PORT:-3001}:3001"
+    environment:
+      PORT: "3001"
+      TZ: "${TIMEZONE:-Asia/Shanghai}"
+      TIMEZONE: "${TIMEZONE:-Asia/Shanghai}"
+      DAILY_CRON: "${DAILY_CRON:-0 9 * * *}"
+      SUNDAY_CRON: "${SUNDAY_CRON:-30 9 * * *}"
+      GITHUB_TOKEN: "${GITHUB_TOKEN:-}"
+      HTTP_PROXY: "${HTTP_PROXY:-}"
+      AI_ENABLED: "${AI_ENABLED:-false}"
+      AI_API_BASE_URL: "${AI_API_BASE_URL:-https://api.openai.com/v1}"
+      AI_API_KEY: "${AI_API_KEY:-}"
+      AI_MODEL: "${AI_MODEL:-gpt-4o-mini}"
+    volumes:
+      - ./data:/app/data
