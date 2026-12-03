@@ -128,9 +128,10 @@ export function RepoRowCard({
     >
       {isTopOne && (
         <BorderBeam
-          size={58}
-          duration={12}
-          borderWidth={1}
+          size={76}
+          cornerRadius={12}
+          duration={10}
+          borderWidth={1.25}
           colorFrom="#fbbf24"
           colorTo="#ffffff"
         />

@@ -100,9 +100,10 @@ export function RankingPanel({
     >
       {isRefreshing && (
         <BorderBeam
-          size={120}
-          duration={5.5}
-          borderWidth={1}
+          size={140}
+          cornerRadius={15}
+          duration={6}
+          borderWidth={1.25}
           colorFrom="#ffffff"
           colorTo="#10b981"
         />

@@ -41,9 +41,10 @@ export function KpiStrip({
         gradientColor="rgba(16, 185, 129, 0.065)"
       >
         <BorderBeam
-          size={72}
-          duration={11}
-          borderWidth={1}
+          size={88}
+          cornerRadius={16}
+          duration={9}
+          borderWidth={1.25}
           colorFrom="#ffffff"
           colorTo="#10b981"
         />

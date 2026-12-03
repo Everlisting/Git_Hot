@@ -216,7 +216,7 @@ export function HeaderBar({
               disabled={jobState.running}
               onClick={() => onRunJob('all')}
               shimmerColor="#ffffff"
-              shimmerSize="0.06em"
+              shimmerSize="1px"
               shimmerDuration="2.8s"
               borderRadius="10px 0 0 10px"
               background="rgba(14, 14, 18, 0.96)"
@@ -236,7 +236,7 @@ export function HeaderBar({
                   disabled={jobState.running}
                   onClick={() => setMenuOpen((o) => !o)}
                   aria-label="选择检索范围"
-                  className="inline-flex h-8 cursor-pointer items-center justify-center rounded-r-[10px] border border-l-0 border-white/[0.16] bg-[#0e0e12] px-2 text-zinc-300 transition hover:bg-zinc-900 hover:text-white disabled:cursor-not-allowed disabled:opacity-55"
+                  className="inline-flex h-8 cursor-pointer items-center justify-center rounded-r-[10px] border border-l-0 border-white/[0.16] bg-[#0e0e12] px-2 text-zinc-300 shadow-[inset_0_-6px_10px_#ffffff12] transition hover:bg-[#14141a] hover:text-white hover:shadow-[inset_0_-6px_10px_#ffffff24] disabled:cursor-not-allowed disabled:opacity-55"
                 >
                   <ChevronDown className="h-3.5 w-3.5" />
                 </button>

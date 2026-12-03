@@ -149,7 +149,7 @@ export function MagicCard(props: MagicCardProps) {
     <motion.div
       onClick={onClick}
       className={cn(
-        "group relative isolate overflow-hidden rounded-xl border border-transparent",
+        "group relative isolate overflow-hidden rounded-xl border-0",
         className
       )}
       onPointerMove={handlePointerMove}
@@ -157,12 +157,11 @@ export function MagicCard(props: MagicCardProps) {
       onPointerEnter={() => reset("enter")}
       style={{
         background: useMotionTemplate`
-          linear-gradient(var(--bg-card-solid) 0 0) padding-box,
           radial-gradient(${gradientSize}px circle at ${mouseX}px ${mouseY}px,
             ${gradientFrom},
             ${gradientTo},
             var(--border-subtle) 100%
-          ) border-box
+          )
         `,
       }}
     >
@@ -209,7 +208,7 @@ export function MagicCard(props: MagicCardProps) {
           }}
         />
       )}
-      <div className={cn("relative z-40 h-full", contentClassName)}>
+      <div className={cn("relative z-40 h-full rounded-[inherit]", contentClassName)}>
         {children}
       </div>
     </motion.div>

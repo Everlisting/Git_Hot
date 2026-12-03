@@ -263,3 +263,17 @@ select option {
 .obsidian-select-content[data-state="closed"] {
   animation: obsidianSelectOut 110ms ease-in forwards;
 }
+
+@keyframes obsidianBeamTravel {
+  from {
+    stroke-dashoffset: var(--beam-start);
+  }
+  to {
+    stroke-dashoffset: var(--beam-end);
+  }
+}
+
+.obsidian-beam-stroke {
+  animation: obsidianBeamTravel var(--beam-duration) linear infinite;
+  animation-delay: var(--beam-delay);
+}
